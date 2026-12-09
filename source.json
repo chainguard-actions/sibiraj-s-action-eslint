@@ -1,6 +1,16 @@
 {
   "owner": "sibiraj-s",
   "repo": "action-eslint",
-  "version": "",
-  "url": "https://github.com/sibiraj-s/action-eslint"
+  "version": "v4.0.3",
+  "commit_sha": "bac748d2601134532390345d77e24072941cb40b",
+  "url": "https://github.com/sibiraj-s/action-eslint",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/sibiraj-s/action-eslint/v4.0.3/sha256-980de46ce54dfc7a00f6c64d3c628498fb940db98baef8d2434a5c605e939327.tar.gz",
+    "sha256": "980de46ce54dfc7a00f6c64d3c628498fb940db98baef8d2434a5c605e939327",
+    "size_bytes": 658006
+  }
 }

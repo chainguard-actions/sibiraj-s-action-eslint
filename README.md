@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.0.0 | [`v4.0.0`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/tree/v4.0.0) | [`43529db`](https://github.com/sibiraj-s/action-eslint/commit/43529db53a6c6c29ebbc93448adc5b780736248f) | [`HARDENING.md`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/blob/v4.0.0/HARDENING.md) |
 | v4.0.1 | [`v4.0.1`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/tree/v4.0.1) | [`c24ff92`](https://github.com/sibiraj-s/action-eslint/commit/c24ff92cabb3ad38994c99f5583c59125ea040b0) | [`HARDENING.md`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/blob/v4.0.1/HARDENING.md) |
 | v4.0.2 | [`v4.0.2`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/tree/v4.0.2) | [`072cb9b`](https://github.com/sibiraj-s/action-eslint/commit/072cb9bd2afac5597fe945bd079961846cb5c3a1) | [`HARDENING.md`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/blob/v4.0.2/HARDENING.md) |
+| v4.0.3 | [`v4.0.3`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/tree/v4.0.3) | [`bac748d`](https://github.com/sibiraj-s/action-eslint/commit/bac748d2601134532390345d77e24072941cb40b) | [`HARDENING.md`](https://github.com/chainguard-actions/sibiraj-s-action-eslint/blob/v4.0.3/HARDENING.md) |
 
 ## Privacy
 
